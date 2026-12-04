@@ -1,0 +1,6 @@
+import{c as r,q as a,a as l,b as e,d as i,e as c,t as n,k as d,O as u}from"./index-CUIvrnZ_.js";/**
+ * @license lucide-vue-next v0.460.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const m=r("SearchXIcon",[["path",{d:"m13.5 8.5-5 5",key:"1cs55j"}],["path",{d:"m8.5 8.5 5 5",key:"a8mexj"}],["circle",{cx:"11",cy:"11",r:"8",key:"4ej97u"}],["path",{d:"m21 21-4.3-4.3",key:"1qie3q"}]]),p={class:"flex flex-col items-center justify-center px-6 py-20 text-center"},f={class:"relative mb-5 h-24 w-24"},y={class:"absolute inset-0 grid place-items-center text-[#B6BCC6]"},h={class:"text-body font-medium text-ink"},x={key:0,class:"mt-1 text-aux text-muted"},k={__name:"EmptyState",props:{title:{type:String,default:"暂无记录"},hint:{type:String,default:""}},setup(s){return(o,t)=>(a(),l("div",p,[e("div",f,[t[0]||(t[0]=e("span",{class:"absolute inset-0 rounded-full bg-[#EEF0F4]"},null,-1)),t[1]||(t[1]=e("span",{class:"absolute left-2 top-3 h-4 w-4 rounded-full bg-primary-soft"},null,-1)),t[2]||(t[2]=e("span",{class:"absolute bottom-2 right-1 h-3 w-3 rounded-full bg-[#E4E8EF]"},null,-1)),e("span",y,[i(c(m),{size:34,"stroke-width":1.5})])]),e("p",h,n(s.title),1),s.hint?(a(),l("p",x,n(s.hint),1)):d("",!0),u(o.$slots,"default")]))}};export{k as _};

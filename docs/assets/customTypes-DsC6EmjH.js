@@ -1,0 +1,1 @@
+import{l as n,D as a}from"./index-CUIvrnZ_.js";const s="custom_types",t=n(JSON.parse(localStorage.getItem(s)||"[]"));function c(){localStorage.setItem(s,JSON.stringify(t.value))}function i(){const o=a(()=>t.value);function u(r){const e=String(r||"").trim();return e?(t.value.includes(e)||(t.value=[...t.value,e],c()),!0):!1}return{customTypes:o,addCustomType:u}}export{i as u};

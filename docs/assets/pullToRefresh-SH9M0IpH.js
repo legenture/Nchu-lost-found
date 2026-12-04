@@ -1,0 +1,6 @@
+import{c as d,C as f,Q as h,l}from"./index-CUIvrnZ_.js";/**
+ * @license lucide-vue-next v0.460.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const m=d("RefreshCwIcon",[["path",{d:"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8",key:"v9h5vc"}],["path",{d:"M21 3v5h-5",key:"1q7to0"}],["path",{d:"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16",key:"3uifl3"}],["path",{d:"M8 16H3v5",key:"1cv678"}]]);function p(v,a=60){const e=l(0),t=l(!1);let u=0,n=!1;function s(o){t.value||window.scrollY<=0&&o.touches.length===1&&(u=o.touches[0].clientY,n=!0)}function r(o){if(!n||t.value)return;const c=o.touches[0].clientY-u;if(c<=0||window.scrollY>0){n=!1,e.value=0;return}o.preventDefault(),e.value=Math.min(90,c*.55)}async function i(){if(n)if(n=!1,e.value>=a*.55){t.value=!0,e.value=a;try{await v()}finally{setTimeout(()=>{t.value=!1,e.value=0},320)}}else e.value=0}return f(()=>{window.addEventListener("touchstart",s,{passive:!0}),window.addEventListener("touchmove",r,{passive:!1}),window.addEventListener("touchend",i)}),h(()=>{window.removeEventListener("touchstart",s),window.removeEventListener("touchmove",r),window.removeEventListener("touchend",i)}),{distance:e,refreshing:t}}export{m as R,p as u};

@@ -1,0 +1,6 @@
+import{c as n,q as o,f as r,d as i,j as d,a as c,w as f,b as e,t as p,e as m,O as u,k as x,S as b,T as h}from"./index-CUIvrnZ_.js";/**
+ * @license lucide-vue-next v0.460.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const k=n("XIcon",[["path",{d:"M18 6 6 18",key:"1bl5f8"}],["path",{d:"m6 6 12 12",key:"d8bk6v"}]]),v={class:"sheet-panel flex max-h-[82vh] w-full max-w-[430px] flex-col rounded-t-[18px] bg-white pb-[env(safe-area-inset-bottom)]"},w={class:"flex items-center justify-between px-4 pb-1 pt-4"},y={class:"text-card-title font-medium text-ink"},g={class:"flex-1 overflow-y-auto px-4 pb-5"},B={__name:"BaseSheet",props:{open:{type:Boolean,default:!1},title:{type:String,default:""}},emits:["close"],setup(a){return(s,t)=>(o(),r(h,{to:"body"},[i(b,{name:"sheet"},{default:d(()=>[a.open?(o(),c("div",{key:0,class:"fixed inset-0 z-50 flex items-end justify-center bg-[#17181A]/30",onClick:t[1]||(t[1]=f(l=>s.$emit("close"),["self"]))},[e("div",v,[e("div",w,[e("h3",y,p(a.title),1),e("button",{class:"grid h-8 w-8 place-items-center rounded-full text-muted transition-colors active:bg-page","aria-label":"关闭",onClick:t[0]||(t[0]=l=>s.$emit("close"))},[i(m(k),{size:20,"stroke-width":1.75})])]),e("div",g,[u(s.$slots,"default")])])])):x("",!0)]),_:3})]))}};export{k as X,B as _};
